@@ -3,3 +3,7 @@ pipeline:
     - steps:
         - run:
             script: echo "hello world"
+        - name: Cmd
+          run:
+            script: echo "Test"
+          id: Cmd
